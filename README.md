@@ -8,6 +8,6 @@ A design concept for a fictional premium barbershop and spa brand. It's a single
 - Filterable services gallery and a booking call-to-action
 - Hand-written HTML, CSS and vanilla JavaScript, with no framework
 
-**Run it:** open `index.html` in a browser.
+**Live:** https://aaron-grooming-lounge.vercel.app · or open `index.html` in a browser.
 
 Built by [Aaron Victor](https://aaron-portfolio-1lid.netlify.app).
